@@ -1,0 +1,76 @@
+{
+  "nama": "LASH",
+  "ikon": "eye",
+  "foto_kategori": "/images/kategori-lash.webp",
+  "banner": [
+    "/images/banner-lash.webp"
+  ],
+  "grup": [
+    {
+      "nama": "Eyelash Extension",
+      "item": [
+        {
+          "nama": "Natural Lashes",
+          "harga": "190K",
+          "deskripsi": "Tampil alami, lembut & elegan untuk kecantikan sehari-hari.",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Volume Lashes",
+          "harga": "220K",
+          "deskripsi": "Lebih bervolume, lebih indah, sempurna untuk tampilan yang berani.",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Russian Lashes",
+          "harga": "260K",
+          "deskripsi": "Ringan & bervolume penuh, sempurna untuk tampilan glamor.",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Anime Lashes",
+          "harga": "280K",
+          "deskripsi": "Efek gelap & dramatis, sempurna untuk tampilan yang memukau.",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Remove Eyelash",
+          "harga": "50K",
+          "deskripsi": "Termasuk pembersihan & perawatan.",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    },
+    {
+      "nama": "Mapping Eyelash",
+      "item": [
+        {
+          "nama": "Natural Eye",
+          "harga": "190K",
+          "deskripsi": "Soft natural lash mapping. Cocok untuk daily look.",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Open Eye",
+          "harga": "250K",
+          "deskripsi": "Membuat mata terlihat lebih bulat & fresh.",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Cat Eye",
+          "harga": "220K",
+          "deskripsi": "Efek mata lebih panjang dan tajam.",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    }
+  ]
+}

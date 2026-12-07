@@ -1,0 +1,194 @@
+{
+  "nama": "RELAXATION",
+  "ikon": "smile",
+  "foto_kategori": "/images/kategori-relax.webp",
+  "banner": [
+    "/images/banner-relax.webp"
+  ],
+  "grup": [
+    {
+      "nama": "Facial Treatment",
+      "item": [
+        {
+          "nama": "Facial Detox",
+          "harga": "250K",
+          "deskripsi": "Membersihkan kulit secara mendalam dari kotoran, minyak, dan polusi agar wajah terasa lebih fresh dan sehat.",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Facial Brightening",
+          "harga": "350K",
+          "deskripsi": "Membantu mencerahkan kulit wajah dan membuat tampilan wajah lebih glowing serta merata.",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Facial Oxy",
+          "harga": "350K",
+          "deskripsi": "Menutrisi dan melembapkan kulit agar wajah tampak lebih segar, halus, dan kenyal.",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Facial Glowing 3 in 1",
+          "harga": "550K",
+          "deskripsi": "Perawatan lengkap untuk membersihkan, mencerahkan, dan membuat kulit tampak glowing maksimal.",
+          "label": "best",
+          "unggulan": 3
+        },
+        {
+          "nama": "Facial Aging",
+          "harga": "280K",
+          "deskripsi": "Membantu merawat elastisitas kulit dan menyamarkan tanda-tanda penuaan dini.",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Facial Punggung",
+          "harga": "110K",
+          "deskripsi": "Membersihkan area punggung dari sel kulit mati, komedo, dan membantu merawat back acne.",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    },
+    {
+      "nama": "Japanese Head Spa",
+      "item": [
+        {
+          "nama": "Japanese Head Spa 60 menit",
+          "harga": "220K",
+          "deskripsi": "Perawatan relaksasi rambut dan kulit kepala ala Jepang yang membantu membersihkan scalp secara mendalam, mengurangi stres, serta membuat rambut lebih sehat, lembut, dan fresh. Manfaat: membersihkan kulit kepala, membantu mengurangi ketombe & rambut rontok, membuat rambut lebih lembut dan shiny, memberikan efek relaxing. Treatment includes: Deep Scalp Cleansing, Hair Wash, Head Massage, Hair Treatment, Steam Therapy, Hair Serum & Styling.",
+          "label": "best",
+          "unggulan": 2
+        },
+        {
+          "nama": "Japanese Head Spa 90 menit",
+          "harga": "250K",
+          "deskripsi": "Isi treatment sama, durasi lebih panjang.",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Japanese Head Spa 120 menit",
+          "harga": "275K",
+          "deskripsi": "Isi treatment sama, durasi paling lengkap.",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    },
+    {
+      "nama": "Sauna & Lulur",
+      "item": [
+        {
+          "nama": "Lulur 90 menit",
+          "harga": "105K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Paket Sauna & Lulur",
+          "harga": "135K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    },
+    {
+      "nama": "Specialist Treatment",
+      "item": [
+        {
+          "nama": "Specialist Treatment",
+          "harga": "120K",
+          "deskripsi": "All treatment only: Perawatan Bokong, Payudara, Punggung, Lengan, Ketiak.",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    },
+    {
+      "nama": "Waxing",
+      "item": [
+        {
+          "nama": "Wax Brazilian",
+          "harga": "150K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Waxing Underarm",
+          "harga": "150K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Waxing Half Arm",
+          "harga": "150K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Waxing Full Arm",
+          "harga": "185K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Waxing Half Foot",
+          "harga": "200K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Waxing Full Foot",
+          "harga": "250K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Full Body Waxing",
+          "harga": "375K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    },
+    {
+      "nama": "Paket Me Time",
+      "item": [
+        {
+          "nama": "Sehari Me Time",
+          "harga": "299K",
+          "deskripsi": "Creambath Sensual, Refleksi, Meni Pedi By Callus",
+          "label": "",
+          "unggulan": 4
+        },
+        {
+          "nama": "Ibu Butuh Me Time",
+          "harga": "199K",
+          "deskripsi": "Massage Full Body & Hot Stone 30 Menit, Creambath Sensual",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Pelepas Penat Cek",
+          "harga": "199K",
+          "deskripsi": "Sauna, Japanese Spa, Garam Hangat, Free Catok",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    }
+  ]
+}

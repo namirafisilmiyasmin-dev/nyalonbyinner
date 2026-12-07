@@ -1,0 +1,80 @@
+{
+  "menu": {
+    "nh": "Home",
+    "ns": "Services",
+    "nl": "Location",
+    "book": "Book"
+  },
+  "promo": [
+    {
+      "ikon": "sparkles",
+      "teks": "Luxurious Creambath with Kerastase, from 125K"
+    },
+    {
+      "ikon": "smile",
+      "teks": "Japanese Head Spa from 220K, relax all day"
+    },
+    {
+      "ikon": "paint",
+      "teks": "Gel polish and nail art, book via WhatsApp"
+    }
+  ],
+  "hero": {
+    "ht": "Nyalon by Inner",
+    "hs": "Hair, nails, lashes and spa. All your favorite treatments at Nyalon, Semarang.",
+    "hb2": "View Services"
+  },
+  "beranda": {
+    "cat_t": "Choose a Treatment",
+    "best_t": "Most Popular",
+    "rev_t": "What Clients Say",
+    "rate_t": "Loved by customers on Google",
+    "blog_t": "Tips & Articles",
+    "blog_all": "See all articles",
+    "visit_t": "Visit Us",
+    "map_open": "Open in Google Maps",
+    "faq_t": "FAQ",
+    "see": "View services"
+  },
+  "layanan": {
+    "svc_t": "Our Services"
+  },
+  "lokasi": {
+    "loc_t": "Find Us",
+    "addr_h": "Address",
+    "landmark": "Look for the pink NYALON Professional Salon & Spa sign in the shophouse row on Jl. Gajah Raya.",
+    "hours": "Daily, 10 am - 8 pm",
+    "dir": "Get Directions",
+    "wa": "Chat on WhatsApp",
+    "msg_t": "Send a Message",
+    "f_name": "Name",
+    "f_msg": "Message",
+    "send": "Send via WhatsApp"
+  },
+  "booking": {
+    "book_t": "Book Appointment",
+    "f_svc": "Service",
+    "f_date": "Date",
+    "f_time": "Time",
+    "bnote": "Our admin will confirm your booking on WhatsApp.",
+    "book_btn": "Book WA"
+  },
+  "label": {
+    "hemat": "Value",
+    "best": "Best Seller"
+  },
+  "faq": [
+    {
+      "tanya": "Do I need a reservation?",
+      "jawab": "Booking via WhatsApp is recommended to skip the wait, but walk-ins are welcome subject to availability."
+    },
+    {
+      "tanya": "How can I pay?",
+      "jawab": "Cash and bank transfer. Contact us for other methods."
+    },
+    {
+      "tanya": "How long is a treatment?",
+      "jawab": "A haircut takes about 30 minutes. Creambath, facial and spa take 60 to 120 minutes."
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "nama": "HAIR",
+  "ikon": "scissors",
+  "foto_kategori": "/images/kategori-hair.webp",
+  "banner": [
+    "/images/banner-hair.webp"
+  ],
+  "grup": [
+    {
+      "nama": "Haircut",
+      "item": [
+        {
+          "nama": "Haircut Junior (Only Woman)",
+          "harga": "100K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Haircut Senior",
+          "harga": "125K / 80K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    },
+    {
+      "nama": "Hair Treatment",
+      "item": [
+        {
+          "nama": "Cuci Blow",
+          "harga": "75K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Cuci Catok",
+          "harga": "95K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Cuci Curly",
+          "harga": "105K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Creambath Sensual + Hot Stone",
+          "harga": "80K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Creambath Luxurious",
+          "harga": "125K",
+          "deskripsi": "Treatment yang dilakukan tidak hanya mendapatkan relaxing akan tetapi creambath premium memberikan nutrisi yang lebih baik terhadap rambut dengan penggunaan Nano Spa Mist dan menggunakan produk yang berkualitas tinggi dari Brand ternama yaitu Kerastase. Include: Hair Wash, Blow, Head Massage, Backtherapy, Hand Massage, Hot Stone & bisa additional Scrub Punggung. Aroma: Coklat, Strawberry, Mint, Greentea, Lidah Buaya, Gingseng, Alpukat.",
+          "label": "best",
+          "unggulan": 1
+        },
+        {
+          "nama": "Hair Mask",
+          "harga": "100K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    },
+    {
+      "nama": "Smoothing",
+      "item": [
+        {
+          "nama": "Smoothing Glossy Treatment",
+          "harga": "450K - 800K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Smoothing Supergloss Treatment",
+          "harga": "800K - 1.200K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Smoothing Super Haircare Treatment",
+          "harga": "2.000K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    },
+    {
+      "nama": "Hair Colour",
+      "item": [
+        {
+          "nama": "Hair Colour (Low / Medium / Long)",
+          "harga": "400K - 1.000K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Balayage M",
+          "harga": "500K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Balayage L",
+          "harga": "600K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    },
+    {
+      "nama": "Haircut Signature Packages",
+      "item": [
+        {
+          "nama": "Basic Relax Cut",
+          "harga": "219K",
+          "deskripsi": "Hair Cut by Professional Stylist, Creambath Sensual, Styling Rambut (Free Hairspray)",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Fresh & Calm Cut",
+          "harga": "239K",
+          "deskripsi": "Hair Cut, Hair Mask, Reflexy",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Relax Signature Cut",
+          "harga": "229K",
+          "deskripsi": "Hair Cut, Creambath Sensual, Refleksi (Me Time singkat tapi berasa)",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    },
+    {
+      "nama": "Paket Hemat ala Nyalon",
+      "item": [
+        {
+          "nama": "Cutting + Hair Mask + RF",
+          "harga": "250K",
+          "deskripsi": "",
+          "label": "hemat",
+          "unggulan": 0
+        },
+        {
+          "nama": "Cutting + Creambath + Sauna",
+          "harga": "275K",
+          "deskripsi": "",
+          "label": "hemat",
+          "unggulan": 0
+        },
+        {
+          "nama": "Cutting + Creambath + Hot Stone",
+          "harga": "150K",
+          "deskripsi": "",
+          "label": "hemat",
+          "unggulan": 0
+        },
+        {
+          "nama": "Creambath Lux + Refleksi 90'",
+          "harga": "165K",
+          "deskripsi": "",
+          "label": "hemat",
+          "unggulan": 0
+        },
+        {
+          "nama": "Haircut + Refleksi 90'",
+          "harga": "160K",
+          "deskripsi": "",
+          "label": "hemat",
+          "unggulan": 0
+        },
+        {
+          "nama": "Perawatan Ketombe",
+          "harga": "250K",
+          "deskripsi": "Cuci, scrub, masker, styling",
+          "label": "hemat",
+          "unggulan": 0
+        }
+      ]
+    }
+  ]
+}

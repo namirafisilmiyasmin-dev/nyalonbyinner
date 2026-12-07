@@ -1,0 +1,4 @@
+# Pengaturan Netlify untuk website Nyalon by Inner
+# Website ini statis: tidak ada proses build, Netlify cukup menayangkan folder "public".
+[build]
+  publish = "public"

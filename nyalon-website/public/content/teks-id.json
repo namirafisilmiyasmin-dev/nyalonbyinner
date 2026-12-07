@@ -1,0 +1,80 @@
+{
+  "menu": {
+    "nh": "Beranda",
+    "ns": "Layanan",
+    "nl": "Lokasi",
+    "book": "Booking"
+  },
+  "promo": [
+    {
+      "ikon": "sparkles",
+      "teks": "Creambath Luxurious pakai Kerastase, mulai 125K"
+    },
+    {
+      "ikon": "smile",
+      "teks": "Japanese Head Spa mulai 220K, rileks seharian"
+    },
+    {
+      "ikon": "paint",
+      "teks": "Gel polish dan nail art, booking via WhatsApp"
+    }
+  ],
+  "hero": {
+    "ht": "Nyalon by Inner",
+    "hs": "Rambut, kuku, bulu mata, sampai spa. Semua perawatan favoritmu ada di Nyalon, Semarang.",
+    "hb2": "Lihat Layanan"
+  },
+  "beranda": {
+    "cat_t": "Pilih Perawatan",
+    "best_t": "Paling Banyak Dipilih",
+    "rev_t": "Kata Pelanggan",
+    "rate_t": "Dipercaya pelanggan di Google",
+    "blog_t": "Tips & Artikel",
+    "blog_all": "Lihat semua artikel",
+    "visit_t": "Kunjungi Kami",
+    "map_open": "Buka di Google Maps",
+    "faq_t": "Pertanyaan Umum",
+    "see": "Lihat layanan"
+  },
+  "layanan": {
+    "svc_t": "Daftar Layanan"
+  },
+  "lokasi": {
+    "loc_t": "Lokasi Kami",
+    "addr_h": "Alamat",
+    "landmark": "Cari papan pink NYALON Professional Salon & Spa di deretan ruko Jl. Gajah Raya.",
+    "hours": "Setiap hari, 10.00 - 20.00",
+    "dir": "Petunjuk Arah",
+    "wa": "Chat WhatsApp",
+    "msg_t": "Kirim Pesan",
+    "f_name": "Nama",
+    "f_msg": "Pesan",
+    "send": "Kirim via WhatsApp"
+  },
+  "booking": {
+    "book_t": "Booking Appointment",
+    "f_svc": "Layanan",
+    "f_date": "Tanggal",
+    "f_time": "Jam",
+    "bnote": "Booking dikonfirmasi admin lewat WhatsApp.",
+    "book_btn": "Pesan WA"
+  },
+  "label": {
+    "hemat": "Hemat",
+    "best": "Best Seller"
+  },
+  "faq": [
+    {
+      "tanya": "Perlu reservasi dulu?",
+      "jawab": "Disarankan booking lewat WhatsApp supaya tidak antre, tapi walk-in tetap dilayani sesuai ketersediaan."
+    },
+    {
+      "tanya": "Bisa bayar pakai apa?",
+      "jawab": "Tunai dan transfer. Hubungi kami untuk metode lain."
+    },
+    {
+      "tanya": "Berapa lama satu treatment?",
+      "jawab": "Haircut sekitar 30 menit. Creambath, facial, dan spa 60 sampai 120 menit."
+    }
+  ]
+}

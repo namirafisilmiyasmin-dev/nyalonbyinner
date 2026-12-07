@@ -1,0 +1,128 @@
+{
+  "nama": "NAIL",
+  "ikon": "paint",
+  "foto_kategori": "/images/kategori-nail.webp",
+  "banner": [
+    "/images/banner-nail.webp"
+  ],
+  "grup": [
+    {
+      "nama": "Manicure & Pedicure",
+      "item": [
+        {
+          "nama": "Basic Manicure",
+          "harga": "50K",
+          "deskripsi": "Nail shaping, cuticle care, hand soak & moisturizer",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Deluxe Manicure",
+          "harga": "130K",
+          "deskripsi": "Nail shaping, cuticle care, hand soak, scrub, massage & moisturizer",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Basic Pedicure",
+          "harga": "70K",
+          "deskripsi": "Nail shaping, cuticle care, foot soak & moisturizer",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Deluxe Pedicure",
+          "harga": "180K",
+          "deskripsi": "Nail shaping, cuticle care, foot soak, scrub, massage & moisturizer",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    },
+    {
+      "nama": "Gel Polish",
+      "item": [
+        {
+          "nama": "Gel Polos Biasa",
+          "harga": "80K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Gel Polos Premium",
+          "harga": "130K - 135K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Tambah warna (maks 2 warna)",
+          "harga": "10K - 15K",
+          "deskripsi": "",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    },
+    {
+      "nama": "Nail Removal (harga per jari)",
+      "item": [
+        {
+          "nama": "Gel Removal Polish",
+          "harga": "FREE",
+          "deskripsi": "Priced per finger",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Gel Removal",
+          "harga": "5K",
+          "deskripsi": "Priced per finger",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "3D Gel Removal",
+          "harga": "10K",
+          "deskripsi": "Special removal for 3D nail art designs, priced per finger",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Nail Extensions Removal",
+          "harga": "10K",
+          "deskripsi": "Removal of any nail extension type, priced per finger",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    },
+    {
+      "nama": "Design & Add Ons",
+      "item": [
+        {
+          "nama": "Low Art",
+          "harga": "5K - 10K/Nail",
+          "deskripsi": "Cateye, Ombre, Dotting, Stiker",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Medium Art",
+          "harga": "5K - 25K/Nail",
+          "deskripsi": "French, Chrome, Marble",
+          "label": "",
+          "unggulan": 0
+        },
+        {
+          "nama": "Hard Art",
+          "harga": "10K - 45K/Nail",
+          "deskripsi": "Acc, 3D, Character",
+          "label": "",
+          "unggulan": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ulasan": [
+    {
+      "nama": "Elmo Kani Content",
+      "teks": "waktu datenggg dikasi minumannn segerr, salonnyaa lucuukk pink pinkk gituuu, bersihh dan wangiii, kakaknyaa ramahh dann baikk baikk lucuuu, pelayanann baguss professional hasilnyaa jugaa baguss luvv bangettt",
+      "bintang": 5,
+      "hati": true,
+      "sumber": "Google Review"
+    },
+    {
+      "nama": "Tiara Rizki",
+      "teks": "bagus bgt, pelayanan ramah dan teliti",
+      "bintang": 5,
+      "hati": false,
+      "sumber": "Google Review"
+    },
+    {
+      "nama": "Fanny Febri",
+      "teks": "Baru kali ini kesini , dan hasilnya cakep banget , sukaa banget , pelayanan nya juga TOP , makasih buat mba junior hairstylist..",
+      "bintang": 5,
+      "hati": false,
+      "sumber": "Google Review"
+    },
+    {
+      "nama": "Sabila Ayu",
+      "teks": "karyawannya ramah dan nyaranin yg bagus dan cocok sama kita gimana, harganya ekonomis dan treatment nya lengkap",
+      "bintang": 5,
+      "hati": false,
+      "sumber": "Google Review"
+    }
+  ]
+}
