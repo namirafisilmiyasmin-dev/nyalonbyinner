@@ -1,13 +1,13 @@
 # Konfigurasi Pages CMS untuk website Nyalon by Inner
 # Menentukan apa saja yang bisa diedit lewat formulir di pagescms.org
 media:
-  input: "public/images"
+  input: "nyalon-website/public/images"
   output: "/images"
 content:
   - name: "pengaturan"
     label: "Pengaturan Umum"
     type: "file"
-    path: "public/content/pengaturan.json"
+    path: "nyalon-website/public/content/pengaturan.json"
     format: "json"
     fields:
       - name: "nama_bisnis"
@@ -73,7 +73,7 @@ content:
   - name: "layanan-hair"
     label: "Layanan: Hair"
     type: "file"
-    path: "public/content/layanan/hair.json"
+    path: "nyalon-website/public/content/layanan/hair.json"
     format: "json"
     fields:
       - name: "nama"
@@ -143,7 +143,7 @@ content:
   - name: "layanan-nail"
     label: "Layanan: Nail"
     type: "file"
-    path: "public/content/layanan/nail.json"
+    path: "nyalon-website/public/content/layanan/nail.json"
     format: "json"
     fields:
       - name: "nama"
@@ -213,7 +213,7 @@ content:
   - name: "layanan-lash"
     label: "Layanan: Lash"
     type: "file"
-    path: "public/content/layanan/lash.json"
+    path: "nyalon-website/public/content/layanan/lash.json"
     format: "json"
     fields:
       - name: "nama"
@@ -283,7 +283,7 @@ content:
   - name: "layanan-relax"
     label: "Layanan: Relaxation"
     type: "file"
-    path: "public/content/layanan/relax.json"
+    path: "nyalon-website/public/content/layanan/relax.json"
     format: "json"
     fields:
       - name: "nama"
@@ -353,7 +353,7 @@ content:
   - name: "ulasan"
     label: "Ulasan Pelanggan"
     type: "file"
-    path: "public/content/ulasan.json"
+    path: "nyalon-website/public/content/ulasan.json"
     format: "json"
     fields:
       - name: "ulasan"
@@ -383,7 +383,7 @@ content:
   - name: "blog"
     label: "Blog / Artikel"
     type: "file"
-    path: "public/content/blog.json"
+    path: "nyalon-website/public/content/blog.json"
     format: "json"
     fields:
       - name: "artikel"
@@ -434,7 +434,7 @@ content:
   - name: "teks-id"
     label: "Teks Situs (Bahasa Indonesia)"
     type: "file"
-    path: "public/content/teks-id.json"
+    path: "nyalon-website/public/content/teks-id.json"
     format: "json"
     fields:
       - name: "menu"
@@ -615,7 +615,7 @@ content:
   - name: "teks-en"
     label: "Teks Situs (English)"
     type: "file"
-    path: "public/content/teks-en.json"
+    path: "nyalon-website/public/content/teks-en.json"
     format: "json"
     fields:
       - name: "menu"
@@ -793,3 +793,4 @@ content:
           - name: "best"
             label: "Teks lencana \"best\""
             type: "string"
+ 
